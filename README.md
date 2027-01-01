@@ -100,4 +100,4 @@ Fine codes supported by the program:
 
 ---
 
-*Developed as part of a Java programming project to practice object-oriented programming and file handling.*
+*Developed as part of a Java programming course project to practice object-oriented programming and file handling.*
