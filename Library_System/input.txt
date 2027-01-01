@@ -1,0 +1,24 @@
+4 4
+3
+10
+AddFineRule LateReturn 3 10 20 50
+AddFineRule DamagedBook 2 100 300
+AddFineRule LostBook 1 500
+AddBook 9780134685991 JavaProgramming Deitel 2019
+AddBook 9780321356680 DataStructures Weiss 2006
+AddBook 9781492056270 CleanCode Martin 1999
+AddMember 2023123456 Ahmed Saleh 2003
+AddMember 2023987456 Sara Ali 2006
+AddMember 2022456789 Omar Khaled 1995
+AddMember 2022765432 Laila Hassan 2008
+IssueBorrow 9780134685991 2023123456 LateReturn 2 false
+IssueBorrow 9780321356680 2023987456 DamagedBook 1 true
+IssueBorrow 9781492056270 2022456789 LostBook 1 false
+IssueBorrow 9780134685991 2022765432 LateReturn 3 false
+IssueBorrow 9780321356680 2023123456 LateReturn 1 false
+IssueBorrow 9781492056270 2023987456 DamagedBook 2 true
+IssueBorrow 9780134685991 2022456789 LateReturn 2 false
+IssueBorrow 9780321356680 2022765432 LostBook 1 false
+IssueBorrow 9781492056270 2023123456 LateReturn 3 false
+IssueBorrow 9780134685991 2023987456 LateReturn 1 true
+Quit
